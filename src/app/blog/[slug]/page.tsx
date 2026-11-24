@@ -123,6 +123,18 @@ function renderMarkdown(content: string) {
       continue;
     }
 
+    // A picture on its own line: ![alt](/images/blog/...)
+    const img = trimmed.match(/^!\[([^\]]*)\]\((\/[^)\s]+)\)$/);
+    if (img) {
+      flushList();
+      elements.push(
+        <figure key={`img-${i}`} className="my-8 overflow-hidden rounded-xl">
+          <Image src={img[2]} alt={img[1]} width={1600} height={900} sizes="(max-width: 768px) 100vw, 768px" className="h-auto w-full object-cover" />
+        </figure>
+      );
+      continue;
+    }
+
     if (trimmed.startsWith("## ")) {
       flushList();
       elements.push(

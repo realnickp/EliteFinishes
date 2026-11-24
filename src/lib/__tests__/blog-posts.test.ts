@@ -16,7 +16,12 @@ const BLOG_SLUGS = new Set(BLOG_POSTS.map((p) => p.slug));
 const STATIC_PATHS = new Set(["/", "/quote", "/quote/quiz", "/contact", "/areas", "/services", "/blog", "/about", "/financing", "/lp/painting/cabinets", "/lp/painting", "/lp/bathroom-remodeling"]);
 
 function internalLinks(content: string): string[] {
-  return [...content.matchAll(/\]\((\/[^)\s]*)\)/g)].map((m) => m[1].split(/[?#]/)[0]);
+  // Pictures (![alt](/images/...)) are checked separately, as files in public/.
+  return [...content.replace(/!\[[^\]]*\]\([^)]*\)/g, "").matchAll(/\]\((\/[^)\s]*)\)/g)].map((m) => m[1].split(/[?#]/)[0]);
+}
+
+function inlineImages(content: string): string[] {
+  return [...content.matchAll(/!\[[^\]]*\]\((\/[^)\s]+)\)/g)].map((m) => m[1]);
 }
 
 function linkExists(href: string): boolean {
@@ -39,6 +44,11 @@ describe.each(BLOG_POSTS.map((p) => [p.slug, p] as const))("blog post %s", (_slu
   it("only links to pages that exist", () => {
     const broken = internalLinks(post.content).filter((href) => !linkExists(href));
     expect(broken).toEqual([]);
+  });
+
+  it("only shows pictures that exist in public/", () => {
+    const missing = inlineImages(post.content).filter((src) => !existsSync(path.join(__dirname, "../../../public", src)));
+    expect(missing).toEqual([]);
   });
 
   it("uses an image that exists and a real service page", () => {
