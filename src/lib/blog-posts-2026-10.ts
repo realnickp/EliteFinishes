@@ -27,7 +27,7 @@ Here's what happened. The job ran about $6,000 over the quote. It took weeks lon
 
 Do the math. The "cheaper" quote ended up costing him about $3,000 more than mine, plus the time, plus the stress, plus the speaker. He told me later he wished he'd gone with us.
 
-I'm not telling you this to knock anybody. I'm telling you because I see it every year, in [kitchens](/services/kitchen-remodeling), in [bathrooms](/services/bathroom-remodeling), in [paint jobs](/services/interior-painting), from [Towson](/areas/towson) to [Glen Burnie](/areas/glen-burnie). The lowest number on paper is almost never the lowest number at the end. So here's exactly what I'd check before you hire anyone. Including me.
+I'm not telling you this to knock anybody. I'm telling you because I see it every year, in kitchens, in bathrooms, in paint jobs. The lowest number on paper is almost never the lowest number at the end. So here's exactly what I'd check before you hire anyone. Including me.
 
 ## 1. Check the MHIC license yourself
 
@@ -47,7 +47,7 @@ When you compare two quotes, line them up item by item. Nine times out of ten, t
 
 ## 3. Ask how they handle changes and surprises
 
-Old Baltimore houses hide things, whether it's a rowhouse in [Canton](/areas/canton) or a split-level in [Parkville](/areas/parkville). Rotted subfloor under a tub. Old wiring behind a wall. Plaster that crumbles when you touch it. (If you're planning a [basement](/services/basement-remodeling), add water to that list.)
+Old Baltimore houses hide things, whether it's a rowhouse in [Canton](/areas/canton) or a split-level in Parkville. Rotted subfloor under a tub. Old wiring behind a wall. Plaster that crumbles when you touch it. (If you're planning a [basement](/services/basement-remodeling), add water to that list.)
 
 A good contractor tells you up front: "Here's what could come up in a house this age, and here's how we'll handle it." Changes should be written down and agreed on before the work happens, with a price. Not discovered on the final invoice.
 
@@ -85,22 +85,14 @@ I'll tell you how we work, and you can hold us to it:
 - Your floors and furniture get covered. Your home gets cleaned up when we leave.
 - We're licensed (MHIC 153498) and insured, and we're a family business. My name is on every job.
 
-If you're getting quotes for [painting](/services/interior-painting), a [bathroom](/services/bathroom-remodeling), or a [kitchen](/services/kitchen-remodeling), I'd be glad to give you one of them. Even if you don't pick us, use the checklist above with whoever you hire. [Request your free estimate here](/quote), or call me at 443-825-0206.
-
-## Where we work
-
-We're based in Baltimore City and work across Baltimore County, Anne Arundel County and Howard County, including [Towson](/areas/towson), [Catonsville](/areas/catonsville), [Ellicott City](/areas/ellicott-city), [Columbia](/areas/columbia), [Glen Burnie](/areas/glen-burnie), [Annapolis](/areas/annapolis), [Parkville](/areas/parkville), [Pikesville](/areas/pikesville), [Owings Mills](/areas/owings-mills), [Severna Park](/areas/severna-park). See [all the areas we serve](/areas).
+If you're getting quotes for painting, a bathroom, or a kitchen, I'd be glad to give you one of them. Even if you don't pick us, use the checklist above with whoever you hire. [Request your free estimate here](/quote), or call me at 443-825-0206.
 
 ## Keep reading
 
 - [How much does it cost to paint a house in Baltimore?](/blog/cost-to-paint-a-house-baltimore)
 - [How much does a bathroom remodel cost in Baltimore?](/blog/bathroom-remodel-cost-baltimore)
 - [How much does a kitchen remodel cost in Baltimore?](/blog/kitchen-remodel-cost-baltimore)
-- [Bathroom remodel ROI: which upgrades pay off at resale](/blog/bathroom-remodel-roi-baltimore)
-- [Signs your kitchen needs a remodel, not just a refresh](/blog/signs-baltimore-home-needs-kitchen-remodel)
-- [How long does exterior paint last in Maryland?](/blog/how-long-does-exterior-paint-last-maryland)
-
-**Our services:** [Interior painting](/services/interior-painting), [Exterior painting](/services/exterior-painting), [Bathroom remodeling](/services/bathroom-remodeling), [Kitchen remodeling](/services/kitchen-remodeling), [Basement finishing](/services/basement-remodeling), [Flooring](/services/flooring), [Home remodeling](/services/home-remodeling), [Decks](/services/decks), [Siding](/services/siding). [See everything we do](/services).`,
+- [Bathroom remodel ROI: which upgrades pay off at resale](/blog/bathroom-remodel-roi-baltimore)`,
   },
   {
     slug: "cost-to-paint-a-house-baltimore",
@@ -128,7 +120,7 @@ Those are real ranges from the jobs we price. Your number depends on your house,
 
 ## What makes an interior paint job cost more (or less)
 
-**Prep.** This is the big one, and it's where cheap quotes cut corners. Patching nail holes and cracks, sanding, caulking trim, priming stains and repairs. Baltimore's older homes, especially plaster walls in rowhouses in [Federal Hill](/areas/federal-hill), [Fells Point](/areas/fells-point) and [Hampden](/areas/hampden), often need more of it. Good prep is why a paint job looks clean for ten years instead of two.
+**Prep.** This is the big one, and it's where cheap quotes cut corners. Patching nail holes and cracks, sanding, caulking trim, priming stains and repairs. Baltimore's older homes, especially plaster walls in rowhouses in [Federal Hill](/areas/federal-hill) and [Fells Point](/areas/fells-point), often need more of it. Good prep is why a paint job looks clean for ten years instead of two.
 
 **How much you're painting.** Walls only is one price. Walls, ceilings, trim, doors, and crown molding is another. Trim and doors take real time with a brush.
 
@@ -142,7 +134,7 @@ Those are real ranges from the jobs we price. Your number depends on your house,
 
 ## What drives exterior painting costs in Baltimore
 
-**Height and access.** A two-story colonial in [Towson](/areas/towson) or [Ellicott City](/areas/ellicott-city) takes more setup than a ranch in [Parkville](/areas/parkville) or [Dundalk](/areas/dundalk). Rowhouses are their own animal: often just a front and back to paint, but tight access and neighbors on both sides.
+**Height and access.** A two-story colonial in Towson or Ellicott City takes more setup than a ranch in Parkville or Dundalk. Rowhouses are their own animal: often just a front and back to paint, but tight access and neighbors on both sides.
 
 **Condition of the surface.** Peeling paint has to come off. Rotted trim has to be repaired before it's painted. Paint over rot and you've wasted your money. Here's [how long exterior paint really lasts in Maryland](/blog/how-long-does-exterior-paint-last-maryland), and what shortens it.
 
@@ -176,20 +168,12 @@ Right now we're also taking **10% off painting and drywall work** when you book 
 
 Ready for a real number on your home? [Get your free painting estimate](/quote), or call me at 443-825-0206. You can also see more about our [interior painting](/services/interior-painting) and [exterior painting](/services/exterior-painting) work.
 
-## Where we work
-
-We're based in Baltimore City and work across Baltimore County, Anne Arundel County and Howard County, including [Baltimore](/areas/baltimore), [Canton](/areas/canton), [Federal Hill](/areas/federal-hill), [Hampden](/areas/hampden), [Towson](/areas/towson), [Lutherville](/areas/lutherville), [Timonium](/areas/timonium), [Cockeysville](/areas/cockeysville), [Essex](/areas/essex), [Middle River](/areas/middle-river), [White Marsh](/areas/white-marsh), [Dundalk](/areas/dundalk). See [all the areas we serve](/areas).
-
 ## Keep reading
 
-- [The cheaper quote cost him $3,000 more: how to choose a contractor](/blog/cheaper-quote-cost-more-choosing-contractor-baltimore)
 - [How much does a bathroom remodel cost in Baltimore?](/blog/bathroom-remodel-cost-baltimore)
 - [How much does a kitchen remodel cost in Baltimore?](/blog/kitchen-remodel-cost-baltimore)
 - [Bathroom remodel ROI: which upgrades pay off at resale](/blog/bathroom-remodel-roi-baltimore)
-- [Signs your kitchen needs a remodel, not just a refresh](/blog/signs-baltimore-home-needs-kitchen-remodel)
-- [How long does exterior paint last in Maryland?](/blog/how-long-does-exterior-paint-last-maryland)
-
-**Our services:** [Interior painting](/services/interior-painting), [Exterior painting](/services/exterior-painting), [Bathroom remodeling](/services/bathroom-remodeling), [Kitchen remodeling](/services/kitchen-remodeling), [Basement finishing](/services/basement-remodeling), [Flooring](/services/flooring), [Home remodeling](/services/home-remodeling), [Decks](/services/decks), [Siding](/services/siding). [See everything we do](/services).`,
+- [Signs your kitchen needs a remodel, not just a refresh](/blog/signs-baltimore-home-needs-kitchen-remodel)`,
   },
   {
     slug: "bathroom-remodel-cost-baltimore",
@@ -212,7 +196,7 @@ We're based in Baltimore City and work across Baltimore County, Anne Arundel Cou
 | Mid-range remodel | New tile floor and shower or tub surround, vanity, toilet, fixtures, lighting | $10,000 to $25,000 |
 | Full gut | Everything down to the studs: new plumbing, shower or tub, tile, vanity, ventilation, electrical | $25,000 to $40,000 and up |
 
-Most hall bathrooms we do, in places like [Catonsville](/areas/catonsville), [Columbia](/areas/columbia) and [Pikesville](/areas/pikesville), land in the middle. Primary bathrooms with a custom tile shower and double vanity land toward the top.
+Most hall bathrooms we do land in the middle. Primary bathrooms with a custom tile shower and double vanity land toward the top.
 
 ## What the individual pieces cost
 
@@ -258,20 +242,12 @@ I come out, look at your bathroom, ask how you use it, and talk through options 
 
 Ready to find out what your bathroom will actually cost? [Get your free bathroom estimate](/quote), or call me at 443-825-0206.
 
-## Where we work
-
-We're based in Baltimore City and work across Baltimore County, Anne Arundel County and Howard County, including [Columbia](/areas/columbia), [Ellicott City](/areas/ellicott-city), [Catonsville](/areas/catonsville), [Arnold](/areas/arnold), [Pasadena](/areas/pasadena), [Severna Park](/areas/severna-park), [Reisterstown](/areas/reisterstown), [Randallstown](/areas/randallstown), [Rosedale](/areas/rosedale), [Towson](/areas/towson). See [all the areas we serve](/areas).
-
 ## Keep reading
 
-- [The cheaper quote cost him $3,000 more: how to choose a contractor](/blog/cheaper-quote-cost-more-choosing-contractor-baltimore)
 - [How much does it cost to paint a house in Baltimore?](/blog/cost-to-paint-a-house-baltimore)
 - [How much does a kitchen remodel cost in Baltimore?](/blog/kitchen-remodel-cost-baltimore)
-- [Bathroom remodel ROI: which upgrades pay off at resale](/blog/bathroom-remodel-roi-baltimore)
 - [Signs your kitchen needs a remodel, not just a refresh](/blog/signs-baltimore-home-needs-kitchen-remodel)
-- [How long does exterior paint last in Maryland?](/blog/how-long-does-exterior-paint-last-maryland)
-
-**Our services:** [Interior painting](/services/interior-painting), [Exterior painting](/services/exterior-painting), [Bathroom remodeling](/services/bathroom-remodeling), [Kitchen remodeling](/services/kitchen-remodeling), [Basement finishing](/services/basement-remodeling), [Flooring](/services/flooring), [Home remodeling](/services/home-remodeling), [Decks](/services/decks), [Siding](/services/siding). [See everything we do](/services).`,
+- [How long does exterior paint last in Maryland?](/blog/how-long-does-exterior-paint-last-maryland)`,
   },
   {
     slug: "kitchen-remodel-cost-baltimore",
@@ -317,7 +293,7 @@ Done right, painted cabinets look like a different kitchen. The key word is "rig
 
 **Appliances.** Easy to overlook when you're budgeting. Decide early whether you're keeping yours.
 
-**Older homes.** In a lot of Baltimore houses, especially rowhouses in [Canton](/areas/canton), [Locust Point](/areas/locust-point) and [Hampden](/areas/hampden), opening up a kitchen means bringing old wiring up to code. Better to plan for it than be surprised by it.
+**Older homes.** In a lot of Baltimore houses, especially rowhouses in [Canton](/areas/canton) and [Locust Point](/areas/locust-point), opening up a kitchen means bringing old wiring up to code. Better to plan for it than be surprised by it.
 
 **Permits.** Plumbing, electrical, and structural changes need them. We handle them.
 
@@ -339,19 +315,11 @@ If you're on the fence about whether you even need a full remodel, here are [the
 
 Ready for a real number? [Get your free kitchen estimate](/quote), call me at 443-825-0206, or look at our [kitchen remodeling work](/services/kitchen-remodeling).
 
-## Where we work
-
-We're based in Baltimore City and work across Baltimore County, Anne Arundel County and Howard County, including [Towson](/areas/towson), [Annapolis](/areas/annapolis), [Owings Mills](/areas/owings-mills), [Pikesville](/areas/pikesville), [Ellicott City](/areas/ellicott-city), [Glen Burnie](/areas/glen-burnie), [Parkville](/areas/parkville), [Fells Point](/areas/fells-point), [Woodlawn](/areas/woodlawn), [Jessup](/areas/jessup). See [all the areas we serve](/areas).
-
 ## Keep reading
 
-- [The cheaper quote cost him $3,000 more: how to choose a contractor](/blog/cheaper-quote-cost-more-choosing-contractor-baltimore)
 - [How much does it cost to paint a house in Baltimore?](/blog/cost-to-paint-a-house-baltimore)
 - [How much does a bathroom remodel cost in Baltimore?](/blog/bathroom-remodel-cost-baltimore)
 - [Bathroom remodel ROI: which upgrades pay off at resale](/blog/bathroom-remodel-roi-baltimore)
-- [Signs your kitchen needs a remodel, not just a refresh](/blog/signs-baltimore-home-needs-kitchen-remodel)
-- [How long does exterior paint last in Maryland?](/blog/how-long-does-exterior-paint-last-maryland)
-
-**Our services:** [Interior painting](/services/interior-painting), [Exterior painting](/services/exterior-painting), [Bathroom remodeling](/services/bathroom-remodeling), [Kitchen remodeling](/services/kitchen-remodeling), [Basement finishing](/services/basement-remodeling), [Flooring](/services/flooring), [Home remodeling](/services/home-remodeling), [Decks](/services/decks), [Siding](/services/siding). [See everything we do](/services).`,
+- [How long does exterior paint last in Maryland?](/blog/how-long-does-exterior-paint-last-maryland)`,
   },
 ];

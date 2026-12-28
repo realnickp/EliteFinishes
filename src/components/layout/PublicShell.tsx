@@ -13,8 +13,8 @@ const StickyMobileCTA = dynamic(() =>
 
 // Loaded after hydration so they don't add to the initial page JS
 const Chatbot = dynamic(() => import("@/components/shared/Chatbot").then((m) => m.Chatbot), { ssr: false });
-const FallSpecialPopup = dynamic(
-  () => import("@/components/shared/FallSpecialPopup").then((m) => m.FallSpecialPopup),
+const NewYearPopup = dynamic(
+  () => import("@/components/shared/NewYearPopup").then((m) => m.NewYearPopup),
   { ssr: false }
 );
 import { CONVERSION_LP_SLUGS } from "@/lib/site-config";
@@ -38,7 +38,7 @@ export function PublicShell({ children }: { children: React.ReactNode }) {
       <Footer />
       <StickyMobileCTA />
       <Chatbot />
-      <FallSpecialPopup />
+      <NewYearPopup />
     </>
   );
 }

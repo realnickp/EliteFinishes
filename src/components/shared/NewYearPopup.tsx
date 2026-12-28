@@ -4,12 +4,12 @@ import Image from "next/image";
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
-import { X, Tag, UtensilsCrossed, PaintRoller, ArrowRight, Phone, Star } from "lucide-react";
+import { X, Tag, UtensilsCrossed, ArrowRight, Phone, Star } from "lucide-react";
 import { FlagStripe } from "@/components/shared/FlagStripe";
 import { SITE } from "@/lib/constants";
 
-// New key so visitors who closed the summer popup still see the fall one
-const STORAGE_KEY = "ef_fall_special_dismissed";
+// New key so visitors who closed the fall popup still see this one
+const STORAGE_KEY = "ef_new_year_2027_dismissed";
 /** Re-show the offer after this many days once dismissed. */
 const SUPPRESS_DAYS = 7;
 /** Desktop: show after this delay. */
@@ -20,7 +20,7 @@ const DESKTOP_DELAY_MS = 6000;
  */
 const SCROLL_DEPTH = 0.35;
 
-export function FallSpecialPopup() {
+export function NewYearPopup() {
   const [open, setOpen] = useState(false);
 
   useEffect(() => {
@@ -79,7 +79,7 @@ export function FallSpecialPopup() {
           exit={{ opacity: 0 }}
           role="dialog"
           aria-modal="true"
-          aria-labelledby="fall-special-title"
+          aria-labelledby="new-year-title"
         >
           {/* Backdrop */}
           <div
@@ -100,8 +100,8 @@ export function FallSpecialPopup() {
             {/* ===== Image hero header ===== */}
             <div className="relative h-48 sm:h-56 overflow-hidden">
               <Image
-                src="/images/work/primary-bath-red-vanity.jpg"
-                alt="Primary bathroom with deep red walls and a marble tub deck by Elite Finishes"
+                src="/images/work/kitchen-slate-blue-shaker-island.jpg"
+                alt="Kitchen with a slate blue shaker island by Elite Finishes"
                 fill
                 className="object-cover object-[center_55%]"
                 sizes="(max-width: 640px) 100vw, 28rem"
@@ -128,11 +128,11 @@ export function FallSpecialPopup() {
                 className="absolute left-4 top-4 z-10 flex h-20 w-20 flex-col items-center justify-center rounded-full bg-gradient-to-br from-brand-green to-brand-green-dark text-center text-white shadow-xl ring-2 ring-white/70"
               >
                 <span className="text-[10px] font-semibold uppercase leading-none tracking-wider text-white/80">
-                  Up to
+                  Get a
                 </span>
                 <span className="font-display text-2xl leading-none">$500</span>
                 <span className="text-[9px] font-semibold uppercase leading-none tracking-wide text-white/80">
-                  Dining
+                  Dinner
                 </span>
               </motion.div>
 
@@ -140,13 +140,13 @@ export function FallSpecialPopup() {
               <div className="absolute inset-x-0 bottom-0 px-6 pb-5 text-white">
                 <span className="inline-flex items-center gap-1.5 rounded-full bg-brand-green/20 border border-brand-green/50 px-3 py-1 text-[11px] font-semibold uppercase tracking-wider text-brand-green backdrop-blur-sm">
                   <Tag className="h-3.5 w-3.5" />
-                  Fall Special
+                  2027 Remodel Offer
                 </span>
                 <h2
-                  id="fall-special-title"
+                  id="new-year-title"
                   className="mt-2.5 font-display text-[1.9rem] leading-[1.05] sm:text-[2.1rem]"
                 >
-                  Save Big This Fall
+                  New Year, New Remodel
                 </h2>
               </div>
             </div>
@@ -154,27 +154,10 @@ export function FallSpecialPopup() {
             {/* ===== Offers ===== */}
             <div className="px-5 pb-6 pt-5 sm:px-7">
               <p className="mb-4 text-sm text-muted-foreground">
-                Two fall offers from {SITE.name}. Book your free estimate to claim yours.
+                Book your kitchen, bathroom or basement remodel with {SITE.name} in 2027 and dinner is on us.
               </p>
 
-              {/* Offer 1 — painting + drywall */}
-              <div className="flex items-center gap-4">
-                <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-brand/10">
-                  <PaintRoller className="h-6 w-6 text-brand" />
-                </div>
-                <div className="min-w-0">
-                  <p className="font-bold leading-tight">
-                    <span className="text-brand">10% off</span> painting &amp; drywall
-                  </p>
-                  <p className="mt-0.5 text-[13px] leading-snug text-muted-foreground">
-                    Interior &amp; exterior painting and all drywall jobs.
-                  </p>
-                </div>
-              </div>
-
-              <div className="my-4 h-px bg-border" />
-
-              {/* Offer 2 — $500 gift card */}
+              {/* $500 gift card */}
               <div className="flex items-center gap-4">
                 <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-brand-green/10">
                   <UtensilsCrossed className="h-6 w-6 text-brand-green" />
@@ -185,8 +168,8 @@ export function FallSpecialPopup() {
                   </p>
                   <p className="mt-0.5 text-[13px] leading-snug text-muted-foreground">
                     To <span className="font-semibold text-foreground">The Capital Grille</span> or{" "}
-                    <span className="font-semibold text-foreground">Ruth&apos;s Chris</span> with any
-                    kitchen remodel, bathroom remodel, new deck, or new roof.
+                    <span className="font-semibold text-foreground">Ruth&apos;s Chris</span> when you
+                    book your remodel.
                   </p>
                 </div>
               </div>
@@ -222,8 +205,8 @@ export function FallSpecialPopup() {
               </div>
 
               <p className="mt-3 text-center text-[10px] leading-relaxed text-muted-foreground/70">
-                Fall Special. Cannot be combined with other discounts.
-                Mention this offer at your free estimate.
+                For kitchen, bathroom and basement remodels booked in 2027. Cannot be combined
+                with other discounts. Mention this offer at your free estimate.
               </p>
             </div>
           </motion.div>

@@ -61,31 +61,23 @@ describe.each(BLOG_POSTS.map((p) => [p.slug, p] as const))("blog post %s", (_slu
   });
 });
 
-describe("posts from Oct 13 to Dec 28, 2026 link heavily", () => {
-  const NEW = BLOG_POSTS.filter((p) => p.date >= "2026-10-13" && p.date < "2026-12-28");
-  it.each(NEW.map((p) => [p.slug, p] as const))("%s has 25+ internal links incl. services, areas and other posts", (_s, post) => {
+// Google's spam policy names "blocks of text that list cities and regions" as keyword stuffing. On Dec 28, 2026 the city
+// lists, service link dumps and stacked town links came out of every post; this keeps them out.
+describe("no keyword stuffing in any post", () => {
+  it.each(BLOG_POSTS.map((p) => [p.slug, p] as const))("%s", (_s, post) => {
     const links = internalLinks(post.content);
-    expect(links.length).toBeGreaterThanOrEqual(25);
+    expect(post.content).not.toMatch(/^## (Where we work|Areas we serve)/m);
+    expect(post.content).not.toMatch(/\*\*Our services:\*\*|We work across \[/);
+    expect(links.filter((l) => l.startsWith("/areas")).length).toBeLessThanOrEqual(3);
+    expect(links.length).toBeLessThanOrEqual(22);
     expect(links.some((l) => l.startsWith("/services/"))).toBe(true);
-    expect(links.filter((l) => l.startsWith("/areas/")).length).toBeGreaterThanOrEqual(5);
-    expect(links.filter((l) => l.startsWith("/blog/")).length).toBeGreaterThanOrEqual(3);
     expect(links).toContain("/quote");
   });
-});
 
-// Google's spam policy names "blocks of text that list cities and regions" as keyword stuffing, so from Dec 28, 2026
-// posts carry a few useful links and no city list.
-describe("posts from Dec 29, 2026", () => {
-  const NEW = BLOG_POSTS.filter((p) => p.date >= "2026-12-28");
-  it("are credited to the owner, link usefully and carry no city list", () => {
-    for (const post of NEW) {
-      const links = internalLinks(post.content);
+  it("credits every post from Dec 28, 2026 on to the owner, with 15 links at most", () => {
+    for (const post of BLOG_POSTS.filter((p) => p.date >= "2026-12-28")) {
       expect(post.author, post.slug).toBe("Victor Cataldi");
-      expect(links.some((l) => l.startsWith("/services/")), post.slug).toBe(true);
-      expect(links, post.slug).toContain("/quote");
-      expect(links.length, post.slug).toBeLessThanOrEqual(15);
-      expect(links.filter((l) => l.startsWith("/areas/")).length, post.slug).toBeLessThanOrEqual(3);
-      expect(post.content, post.slug).not.toMatch(/^## Where we work/m);
+      expect(internalLinks(post.content).length, post.slug).toBeLessThanOrEqual(15);
     }
   });
 });

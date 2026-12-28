@@ -468,7 +468,7 @@ We'll tell you honestly during an estimate whether a full remodel or a targeted 
   },
 ];
 
-/** Links every earlier post to the newer guides, the service pages and the main area pages. */
+/** Links every earlier post to the newer guides and its own service page. */
 function withRelatedLinks(post: BlogPost): BlogPost {
   const footer = `
 
@@ -479,9 +479,7 @@ function withRelatedLinks(post: BlogPost): BlogPost {
 - [How much does a kitchen remodel cost in Baltimore?](/blog/kitchen-remodel-cost-baltimore)
 - [The cheaper quote cost him $3,000 more: how to choose a contractor](/blog/cheaper-quote-cost-more-choosing-contractor-baltimore)
 
-**Our services:** [interior painting](/services/interior-painting), [exterior painting](/services/exterior-painting), [bathroom remodeling](/services/bathroom-remodeling), [kitchen remodeling](/services/kitchen-remodeling), [basement finishing](/services/basement-remodeling), [flooring](/services/flooring) and [home remodeling](/services/home-remodeling).
-
-We work across [Baltimore](/areas/baltimore), [Towson](/areas/towson), [Catonsville](/areas/catonsville), [Ellicott City](/areas/ellicott-city), [Columbia](/areas/columbia), [Glen Burnie](/areas/glen-burnie), [Annapolis](/areas/annapolis) and [the rest of the Baltimore area](/areas). Questions about your project? [Get a free estimate](/quote) or call 443-825-0206.`;
+See our [${post.relatedService.toLowerCase()} page](/services/${post.relatedServiceSlug}) for how we do it. Questions about your project? [Get a free estimate](/quote) or call 443-825-0206.`;
   return { ...post, content: post.content + footer };
 }
 
