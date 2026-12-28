@@ -12,6 +12,8 @@ export interface BlogPost {
   relatedService: string;
   relatedServiceSlug: string;
   content: string;
+  /** The person credited, e.g. the owner. Posts without one are credited to the company. */
+  author?: string;
 }
 
 const EARLIER_POSTS: BlogPost[] = [

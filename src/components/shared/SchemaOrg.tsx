@@ -231,6 +231,7 @@ interface BlogPostSchemaProps {
   slug: string;
   datePublished: string;
   image?: string;
+  author?: string;
 }
 
 export function BlogPostSchema({
@@ -239,6 +240,7 @@ export function BlogPostSchema({
   slug,
   datePublished,
   image,
+  author,
 }: BlogPostSchemaProps) {
   const schema = {
     "@context": "https://schema.org",
@@ -247,7 +249,9 @@ export function BlogPostSchema({
     description,
     datePublished,
     dateModified: datePublished,
-    author: { "@id": BUSINESS_ID },
+    author: author
+      ? { "@type": "Person", name: author, jobTitle: "Owner", url: `${SITE.url}/about`, worksFor: { "@id": BUSINESS_ID } }
+      : { "@id": BUSINESS_ID },
     publisher: { "@id": BUSINESS_ID },
     url: `${SITE.url}/blog/${slug}`,
     ...(image && { image: `${SITE.url}${image}` }),

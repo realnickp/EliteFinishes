@@ -30,20 +30,19 @@ Use only numbers that already appear in:
 
 Never make up a price, a timeline, or a competitor's price. If the topic needs a number we don't have, skip the topic as described above.
 
-## Links: lots of internal links (the test enforces this)
+## Links: a few useful ones (the test enforces this, changed 2026-12-28)
 
-Every post needs at least 25 internal markdown links, written as `[text](/path)`:
+Google's spam policy lists "blocks of text that list cities and regions that a web page is trying to rank for" as keyword stuffing. So:
 
-- At least one `/services/<slug>` link. The slugs are the folder names in `src/app/services/`.
-- At least 5 `/areas/<slug>` links, woven into the text. The slugs are in `CITY_DATA` in `src/lib/constants.ts`, e.g. towson, catonsville, ellicott-city, columbia, glen-burnie, annapolis, canton, federal-hill, hampden, parkville, dundalk, pikesville.
-- At least 3 `/blog/<slug>` links to other posts.
-- At least one `[...](/quote)` call to action, plus the phone number.
-- End with `## Where we work` (a city list with links), `## Keep reading` (links to 5 to 6 related posts) and an **Our services:** line linking service pages. Copy the pattern from the posts in `src/lib/blog-posts-2026-10.ts`.
+- 5 to 15 internal links, each one where a reader would actually want it. At least one `/services/<slug>` and one `[...](/quote)`.
+- At most 3 `/areas/<slug>` links, only where the text is really about that place.
+- No `## Where we work` section, no list of cities, no **Our services:** link line. A short `## Keep reading` with 2 to 3 related posts is fine.
 
 Only link to pages that exist. Allowed static paths: `/`, `/quote`, `/contact`, `/areas`, `/services`, `/blog`, `/about`, `/financing`, `/lp/painting/cabinets`.
 
 ## Post fields
 
+- `author`: always `"Victor Cataldi"` (Nick, 2026-12-28)
 - `slug`: lowercase-with-dashes, usually ending in `-baltimore`
 - `date`: today's date as YYYY-MM-DD
 - `image`: a real job photo from `public/images/work/`. Don't use the same image as the newest 3 posts. Never use stock photos.

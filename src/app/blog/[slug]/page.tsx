@@ -186,6 +186,7 @@ export default async function BlogPostPage({ params }: Props) {
         slug={post.slug}
         datePublished={post.date}
         image={post.image}
+        author={post.author}
       />
 
       <Breadcrumbs items={[
@@ -216,6 +217,12 @@ export default async function BlogPostPage({ params }: Props) {
           <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold leading-tight">
             {post.title}
           </h1>
+          {post.author && (
+            <p className="mt-4 text-sm text-primary-foreground/70">
+              Written by{" "}
+              <Link href="/about" className="font-semibold text-primary-foreground underline underline-offset-2 hover:text-brand">{post.author}</Link>, owner of Elite Finishes
+            </p>
+          )}
         </div>
       </section>
 
@@ -237,6 +244,22 @@ export default async function BlogPostPage({ params }: Props) {
           </div>
 
           {/* Author Bio */}
+          {post.author ? (
+            <div className="mt-10 flex items-start gap-4 p-6 rounded-2xl bg-warm-bg border border-border/30">
+              <div className="flex-shrink-0 h-14 w-14 rounded-full bg-gradient-to-br from-brand to-brand-dark flex items-center justify-center text-white font-bold text-xl">
+                {post.author.split(" ").map((n) => n[0]).join("")}
+              </div>
+              <div>
+                <p className="font-bold text-sm">
+                  <Link href="/about" className="hover:text-brand">{post.author}</Link>
+                </p>
+                <p className="text-xs text-muted-foreground mb-2">Owner, Elite Finishes ({SITE.license})</p>
+                <p className="text-sm text-muted-foreground leading-relaxed">
+                  {post.author} owns Elite Finishes, a family owned, licensed and insured painting and home remodeling company serving Baltimore City and Baltimore, Anne Arundel and Howard counties. He comes out for estimates himself.
+                </p>
+              </div>
+            </div>
+          ) : (
           <div className="mt-10 flex items-start gap-4 p-6 rounded-2xl bg-warm-bg border border-border/30">
             <div className="flex-shrink-0 h-14 w-14 rounded-full bg-gradient-to-br from-brand to-brand-dark flex items-center justify-center text-white font-bold text-xl">
               EF
@@ -251,6 +274,7 @@ export default async function BlogPostPage({ params }: Props) {
               </p>
             </div>
           </div>
+          )}
 
           {/* End-of-post CTA */}
           <div className="mt-12 rounded-2xl bg-warm-bg border border-border/50 p-8 text-center">

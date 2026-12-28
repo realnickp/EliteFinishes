@@ -61,8 +61,8 @@ describe.each(BLOG_POSTS.map((p) => [p.slug, p] as const))("blog post %s", (_slu
   });
 });
 
-describe("new posts link heavily", () => {
-  const NEW = BLOG_POSTS.filter((p) => p.date >= "2026-10-13");
+describe("posts from Oct 13 to Dec 28, 2026 link heavily", () => {
+  const NEW = BLOG_POSTS.filter((p) => p.date >= "2026-10-13" && p.date < "2026-12-29");
   it.each(NEW.map((p) => [p.slug, p] as const))("%s has 25+ internal links incl. services, areas and other posts", (_s, post) => {
     const links = internalLinks(post.content);
     expect(links.length).toBeGreaterThanOrEqual(25);
@@ -70,5 +70,22 @@ describe("new posts link heavily", () => {
     expect(links.filter((l) => l.startsWith("/areas/")).length).toBeGreaterThanOrEqual(5);
     expect(links.filter((l) => l.startsWith("/blog/")).length).toBeGreaterThanOrEqual(3);
     expect(links).toContain("/quote");
+  });
+});
+
+// Google's spam policy names "blocks of text that list cities and regions" as keyword stuffing, so from Dec 29, 2026
+// posts carry a few useful links and no city list.
+describe("posts from Dec 29, 2026", () => {
+  const NEW = BLOG_POSTS.filter((p) => p.date >= "2026-12-29");
+  it("are credited to the owner, link usefully and carry no city list", () => {
+    for (const post of NEW) {
+      const links = internalLinks(post.content);
+      expect(post.author, post.slug).toBe("Victor Cataldi");
+      expect(links.some((l) => l.startsWith("/services/")), post.slug).toBe(true);
+      expect(links, post.slug).toContain("/quote");
+      expect(links.length, post.slug).toBeLessThanOrEqual(15);
+      expect(links.filter((l) => l.startsWith("/areas/")).length, post.slug).toBeLessThanOrEqual(3);
+      expect(post.content, post.slug).not.toMatch(/^## Where we work/m);
+    }
   });
 });
