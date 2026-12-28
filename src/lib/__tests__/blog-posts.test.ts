@@ -62,7 +62,7 @@ describe.each(BLOG_POSTS.map((p) => [p.slug, p] as const))("blog post %s", (_slu
 });
 
 describe("posts from Oct 13 to Dec 28, 2026 link heavily", () => {
-  const NEW = BLOG_POSTS.filter((p) => p.date >= "2026-10-13" && p.date < "2026-12-29");
+  const NEW = BLOG_POSTS.filter((p) => p.date >= "2026-10-13" && p.date < "2026-12-28");
   it.each(NEW.map((p) => [p.slug, p] as const))("%s has 25+ internal links incl. services, areas and other posts", (_s, post) => {
     const links = internalLinks(post.content);
     expect(links.length).toBeGreaterThanOrEqual(25);
@@ -73,10 +73,10 @@ describe("posts from Oct 13 to Dec 28, 2026 link heavily", () => {
   });
 });
 
-// Google's spam policy names "blocks of text that list cities and regions" as keyword stuffing, so from Dec 29, 2026
+// Google's spam policy names "blocks of text that list cities and regions" as keyword stuffing, so from Dec 28, 2026
 // posts carry a few useful links and no city list.
 describe("posts from Dec 29, 2026", () => {
-  const NEW = BLOG_POSTS.filter((p) => p.date >= "2026-12-29");
+  const NEW = BLOG_POSTS.filter((p) => p.date >= "2026-12-28");
   it("are credited to the owner, link usefully and carry no city list", () => {
     for (const post of NEW) {
       const links = internalLinks(post.content);

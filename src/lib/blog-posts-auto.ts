@@ -8,7 +8,7 @@ export const AUTO_POSTS: BlogPost[] = [
     "slug": "how-to-know-if-brick-needs-repointing-baltimore",
     "title": "Does Your Brick Need Repointing? How to Tell, and What a Good Job Looks Like",
     "description": "Repoint when mortar crumbles, cracks or sinks back, bricks loosen or inside walls get damp. How to check your wall, and what a proper repointing job involves.",
-    "date": "2026-12-29",
+    "date": "2026-12-28",
     "author": "Victor Cataldi",
     "image": "/images/blog/how-to-know-if-brick-needs-repointing-baltimore.jpg",
     "imageAlt": "Front wall of an old red brick rowhouse with eroded, recessed mortar joints and flaked brick faces under a stone windowsill, a trowel and hawk with fresh mortar on the sill and white marble stoops down the block",
