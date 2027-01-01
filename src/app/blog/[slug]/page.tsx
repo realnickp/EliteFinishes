@@ -33,6 +33,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       description: post.description,
       type: "article",
       publishedTime: post.date,
+      modifiedTime: post.updatedAt || post.date,
       url: `${SITE.url}/blog/${slug}`,
       images: [{ url: "/images/og-default.jpg", width: 1200, height: 630, alt: "Elite Finishes, painting and remodeling in Baltimore, MD" }],
     },
@@ -185,6 +186,7 @@ export default async function BlogPostPage({ params }: Props) {
         description={post.description}
         slug={post.slug}
         datePublished={post.date}
+        dateModified={post.updatedAt}
         image={post.image}
         author={post.author}
       />

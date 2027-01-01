@@ -230,6 +230,7 @@ interface BlogPostSchemaProps {
   description: string;
   slug: string;
   datePublished: string;
+  dateModified?: string;
   image?: string;
   author?: string;
 }
@@ -239,6 +240,7 @@ export function BlogPostSchema({
   description,
   slug,
   datePublished,
+  dateModified,
   image,
   author,
 }: BlogPostSchemaProps) {
@@ -248,7 +250,7 @@ export function BlogPostSchema({
     headline: title,
     description,
     datePublished,
-    dateModified: datePublished,
+    dateModified: dateModified || datePublished,
     author: author
       ? { "@type": "Person", name: author, jobTitle: "Owner", url: `${SITE.url}/about`, worksFor: { "@id": BUSINESS_ID } }
       : { "@id": BUSINESS_ID },

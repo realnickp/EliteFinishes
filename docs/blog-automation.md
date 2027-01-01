@@ -14,6 +14,7 @@ A scheduled cloud agent publishes one post every **Tuesday and Friday**. This fi
 ## Voice: Victor Cataldi, owner
 
 - First person, as Victor. He's Italian, family oriented, serious, no fluff. He cares about customers and how the job feels to them: protecting the home, cleaning up, telling the truth about price.
+- It has to read like Victor talking to one homeowner, not a manual (Nick, 2027-01-01: the blogs felt "AI generated", "so teachy", "impersonal"; all 34 posts were rewritten that day). Open as Victor, use "I" for his opinions and advice, use contractions, and no bold labels at the start of paragraphs or list items. There is no interview with Victor on file, so new first-person lines are opinion and advice only, never a new fact about him, his family or a job.
 - Give real value: straight answers, what drives cost, what to watch out for, what he would do. No hype words ("premier", "top-notch", "unparalleled", "elevate"). No emoji. Keep em dashes rare. Short paragraphs.
 - Write for Baltimore homeowners. Mention local housing (rowhouses, plaster walls, pre-1978 homes, colonials and split-levels in the county) where it's relevant.
 - 900 to 1,400 words. Use `##` section headings. Use a `| table |` when comparing options or prices.
@@ -43,6 +44,7 @@ Only link to pages that exist. Allowed static paths: `/`, `/quote`, `/contact`, 
 ## Post fields
 
 - `author`: always `"Victor Cataldi"` (Nick, 2026-12-28)
+- `updatedAt`: leave it off a new post. Set it (YYYY-MM-DD) only when an existing post gets a real rewrite; it feeds the sitemap and the schema's modified date.
 - `slug`: lowercase-with-dashes, usually ending in `-baltimore`
 - `date`: today's date as YYYY-MM-DD
 - `image`: a real job photo from `public/images/work/`. Don't use the same image as the newest 3 posts. Never use stock photos.

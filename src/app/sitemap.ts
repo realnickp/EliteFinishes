@@ -29,7 +29,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...CITY_DATA.map((city) => ({ url: `${baseUrl}/areas/${city.slug}` })),
     ...BLOG_POSTS.map((post) => ({
       url: `${baseUrl}/blog/${post.slug}`,
-      lastModified: new Date(post.date),
+      lastModified: new Date(post.updatedAt || post.date),
     })),
   ];
 }
