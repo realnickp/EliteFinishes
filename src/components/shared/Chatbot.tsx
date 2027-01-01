@@ -182,12 +182,19 @@ export function Chatbot() {
 
   const panelOpen = phase === "form" || phase === "chat";
 
+  // The GoHighLevel text widget sits bottom right. On phones this panel is full
+  // width, so globals.css hides that widget while the panel is open.
+  useEffect(() => {
+    document.documentElement.classList.toggle("alex-chat-open", panelOpen);
+    return () => document.documentElement.classList.remove("alex-chat-open");
+  }, [panelOpen]);
+
   return (
     <>
       {/* Panel */}
       {panelOpen && (
         <div
-          className="fixed z-50 flex flex-col bg-white shadow-2xl border border-gray-200 overflow-hidden bottom-16 left-2 right-2 rounded-2xl sm:bottom-24 sm:right-4 sm:left-auto sm:rounded-2xl sm:w-[calc(100vw-2rem)] sm:max-w-sm"
+          className="fixed z-50 flex flex-col bg-white shadow-2xl border border-gray-200 overflow-hidden bottom-16 left-2 right-2 rounded-2xl sm:bottom-24 sm:left-4 sm:right-auto sm:rounded-2xl sm:w-[calc(100vw-2rem)] sm:max-w-sm"
           style={{ maxHeight: "min(520px, calc(100dvh - 6rem))" }}
         >
           {/* Header */}
@@ -385,10 +392,10 @@ export function Chatbot() {
         </div>
       )}
 
-      {/* Floating button — compact label on mobile, full text on desktop */}
+      {/* Floating button, bottom left (the GoHighLevel text widget has the right corner) */}
       <button
         onClick={() => setPhase((p) => (p === "idle" ? "form" : "idle"))}
-        className="fixed bottom-[5.5rem] sm:bottom-6 right-4 z-50 flex min-h-[48px] items-center justify-center gap-1.5 bg-brand hover:bg-brand-dark text-brand-foreground font-semibold rounded-full shadow-lg hover:shadow-xl transition-all duration-200 active:scale-95 text-xs px-4 sm:text-sm sm:px-4"
+        className="fixed bottom-[5.5rem] sm:bottom-6 left-4 z-50 flex min-h-[48px] items-center justify-center gap-1.5 bg-brand hover:bg-brand-dark text-brand-foreground font-semibold rounded-full shadow-lg hover:shadow-xl transition-all duration-200 active:scale-95 text-xs px-4 sm:text-sm sm:px-4"
         aria-label={panelOpen ? "Close chat" : "Chat with us"}
       >
         {panelOpen ? (

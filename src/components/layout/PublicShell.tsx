@@ -17,6 +17,10 @@ const NewYearPopup = dynamic(
   () => import("@/components/shared/NewYearPopup").then((m) => m.NewYearPopup),
   { ssr: false }
 );
+const GhlChatWidget = dynamic(
+  () => import("@/components/shared/GhlChatWidget").then((m) => m.GhlChatWidget),
+  { ssr: false }
+);
 import { CONVERSION_LP_SLUGS } from "@/lib/site-config";
 
 export function PublicShell({ children }: { children: React.ReactNode }) {
@@ -38,6 +42,7 @@ export function PublicShell({ children }: { children: React.ReactNode }) {
       <Footer />
       <StickyMobileCTA />
       <Chatbot />
+      <GhlChatWidget />
       <NewYearPopup />
     </>
   );

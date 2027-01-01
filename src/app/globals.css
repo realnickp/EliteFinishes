@@ -231,3 +231,11 @@
 @keyframes slideInRight {
   to { opacity: 1; transform: translateX(0); }
 }
+
+/* Phones: the Alex chat panel is full width, so the GoHighLevel text widget
+   steps aside while that panel is open */
+@media (max-width: 639px) {
+  html.alex-chat-open chat-widget {
+    display: none;
+  }
+}
