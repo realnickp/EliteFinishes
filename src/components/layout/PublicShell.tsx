@@ -22,6 +22,7 @@ const GhlChatWidget = dynamic(
   { ssr: false }
 );
 import { CONVERSION_LP_SLUGS } from "@/lib/site-config";
+import { isGhlWidgetPath } from "@/lib/ghl-widget-pages";
 
 export function PublicShell({ children }: { children: React.ReactNode }) {
   const pathname = usePathname();
@@ -30,6 +31,8 @@ export function PublicShell({ children }: { children: React.ReactNode }) {
   const isConversionLanding = CONVERSION_LP_SLUGS.some(
     (slug) => pathname === `/lp/${slug}` || pathname.startsWith(`/lp/${slug}/`)
   );
+
+  const showGhlWidget = isGhlWidgetPath(pathname);
 
   if (isDashboard || isConversionLanding) {
     return <>{children}</>;
@@ -41,8 +44,10 @@ export function PublicShell({ children }: { children: React.ReactNode }) {
       <main className="min-h-screen pb-16 lg:pb-0">{children}</main>
       <Footer />
       <StickyMobileCTA />
-      <Chatbot />
-      <GhlChatWidget />
+      {/* A2P rule: no phone form on a page that shows the GoHighLevel widget,
+          and Alex asks for a phone number, so it is one or the other */}
+      {!showGhlWidget && <Chatbot />}
+      <GhlChatWidget visible={showGhlWidget} />
       <NewYearPopup />
     </>
   );
